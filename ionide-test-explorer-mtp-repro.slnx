@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Lib/Lib.fsproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MTPv2.xUnit.Tests/MTPv2.xUnit.Tests.fsproj" />
+    <Project Path="tests/TestLib/TestLib.fsproj" />
+  </Folder>
+</Solution>
